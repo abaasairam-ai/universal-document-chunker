@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+chunks.jsonl
+*.jsonl
+.DS_Store
